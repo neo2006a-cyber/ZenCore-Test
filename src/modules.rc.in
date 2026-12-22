@@ -1,0 +1,5 @@
+// Icon SHA-256: @ZENCORE_ICON_SHA256@
+#include "@CMAKE_CURRENT_SOURCE_DIR@/src/resource_ids.h"
+IDI_ZENCORE ICON "@CMAKE_CURRENT_BINARY_DIR@/zencore.ico"
+101 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/third_party/pawnio/AMDFamily17.bin"
+102 RCDATA "@CMAKE_CURRENT_SOURCE_DIR@/third_party/pawnio/RyzenSMU.bin"

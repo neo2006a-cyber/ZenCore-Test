@@ -1,0 +1,7 @@
+build*/
+*.exe
+*.pdb
+telemetry.txt
+
+ZenCore-Test.ini
+.vs/
